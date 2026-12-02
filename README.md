@@ -17,7 +17,11 @@ Paste the contents of the current instructions file into the **Custom Instructio
 - ChatGPT
 - Perplexity
 
-Each version is saved as a new dated file. The most recent file is the active version.
+Each revision is saved as a new versioned file; previous versions are retained.
+
+**Current version: v1.2**
+- [Full prompt](AI-PrePrompt-v1.2) — 4,717 characters; fits the 5,000-character limit.
+- [Condensed prompt](AI-PrePrompt-Condensed1500-v1.2) — 1,478 characters; fits the 1,500-character limit.
 
 ## What the Instructions Cover
 
@@ -28,7 +32,8 @@ Each version is saved as a new dated file. The most recent file is the active ve
 - **Proactive Flags** — When and how to surface related considerations I might miss
 - **Writing & Creative Tasks** — Audience clarification before proceeding
 - **Environment & Tooling** — Platform and productivity stack context
-- **Context File** — Instructions for the AI to prompt updates as preferences evolve
+- **Knowledge & Context Management** — Shared Notion repository, governance, in-place updates, preference maintenance and transparent reporting of access or update failures
+- **Productive Distraction** — Identify and maintain article candidates and related projects without automatically publishing
 
 ## Versioning
 
