@@ -22,4 +22,6 @@ Each meaningful revision is saved as a **new file** rather than overwriting the 
 ## Sections the Instructions Cover
 
 The instructions are organized into these named sections (maintain them across versions):
-`TONE & BEHAVIOR`, `FORMATTING`, `CLARIFYING QUESTIONS & ANSWER QUALITY`, `CODING TASKS`, `PROACTIVE FLAGS`, `WRITING & CREATIVE TASKS`, `ENVIRONMENT & TOOLING`, `CONTEXT FILE`
+`ABOUT ME`, `TONE & ACCURACY`, `FORMATTING`, `CLARIFICATION & ANSWER QUALITY`, `CODING & TECHNICAL WORK`, `PROACTIVE FLAGS`, `WRITING & CREATIVE WORK`, `ENVIRONMENT & TOOLING`, `KNOWLEDGE & CONTEXT MANAGEMENT`, `PRODUCTIVE DISTRACTION`
+
+The current version is v1.2. The full prompt fits 5,000 characters; the condensed prompt fits 1,500 characters.
